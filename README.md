@@ -227,8 +227,6 @@ Then validate and reload Nginx:
 sudo nginx -t
 sudo systemctl reload nginx
 ```
-    }
-
 
 Restart shiny-server:
 
