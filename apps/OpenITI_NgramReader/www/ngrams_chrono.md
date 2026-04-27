@@ -1,0 +1,1 @@
+The following two plots show the chronological distribution of selected ngrams. You can download each plot by clicking on the “camera” button, which will appear if you hover over a plot.

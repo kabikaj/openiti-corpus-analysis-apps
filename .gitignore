@@ -1,0 +1,16 @@
+.RData
+.Rhistory
+.Rapp.history
+.DS_Store
+*/.DS_Store
+
+rsconnect/
+*/rsconnect/
+.Rproj.user/
+renv/library/
+packrat/lib*/
+
+*.zip
+
+tmp/
+temp/

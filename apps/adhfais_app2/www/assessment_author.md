@@ -1,0 +1,1 @@
+Author assessment is based on the summary of rolling assessments of all the author’s books available in the OpenITI corpus.

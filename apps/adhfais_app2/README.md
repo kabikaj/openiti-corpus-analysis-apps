@@ -1,0 +1,5 @@
+This is an appendix to the monograph “A Digital Humanities for Arabic and Islamic Studies: Proposition to the Field” (working title), to be published by Brill (expected 2025 or early 2026).
+
+ADHFAIS APP{ENDIX} 2: M10 Book Classification, 2025 (OpenITI, Release ver. 2023.1.8) is an experiment on the classification of works from the Arabic Written Tradition as it is represented by the OpenITI Corpus. Each work is measured against a group of texts that have been selected to represent a particular type of texts (“genre”). With this approach we can avoid “hard” classification where any given work has to be squeezed into a particular category (“genre”) at the expense of being excluded from others. The evaluations are made using M10 model, containing 10 main types. Link: eis1600.aai.uni-hamburg.de/shiny/OpenITI_BookClassification/.
+
+This is an R Application, built in R Shiny. To run, you need to have R and RStudio installed; you may need to install missing libraries as well. To run, open `app.R` in RStudio and click `Run App` button in the top right corner of your script area.

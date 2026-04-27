@@ -1,0 +1,12 @@
+services:
+  eis1600-shiny:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    image: eis1600/openiti-corpus-analysis:latest
+    container_name: corpus-analysis-apps
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:13838:3838"
+    environment:
+      - TZ=Europe/Berlin

@@ -1,0 +1,3 @@
+Rolling assessment allows us to see which parts of the work have strong signal for particular categories of comparables. Rolling assessment is based on the evaluation of overlapping sections of texts, where each section is evaluated separately. The graph below shows the fluctuations of signals of different categories of comparables: light thin green line denoted the complete lack of the signal, while dark thick line shows varying degrees of the signal.
+
+**NB:** If you see an error and no rolling graph, it means that the rolling assessment is not possible due to the insufficient length of the selected text. (This usually happens with particularly short texts.)

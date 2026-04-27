@@ -1,0 +1,1 @@
+TF-IDF comparison allows us to identify books that use similar vocabulary (here both unigrams and bigrams). The table shows top 1,500 matches for the selected book. The most meaningful matches have `distance` values within the range of 0.75-0.99 (the closer the value to 1, the more meaningful the match is).

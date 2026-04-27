@@ -1,0 +1,11 @@
+class	translit	english_alt	english	abbrev
+tafsir	tafsīr	Qurʾānic exegesis (tafsīr)	exegetical (tafsīr)	EXE
+hadith	ḥadīṯ	Prophetic tradition (ḥadīṯ)	Tradition-based (ḥadīṯ)	TRD
+fiqh	fiqh	legal texts (fiqh)	legal (fiqh)	LEG
+balagha	balāġaŧ	rhetoric / eloquence (balāġaŧ)	linguistic (naḥw, balāġaŧ)	LNG
+poetry	šiʿr	poetry (šiʿr)	poetic (šiʿr)	POE
+tarajim	tarājim	biographical collections (tarājim)	biographical (tarājim)	BIO
+chronicles	tawāriḫ	chronicles (tawāriḫ)	historical (tawāriḫ)	HIS
+medicine	ṭibb	medical texts (ṭibb)	medical (ṭibb)	MED
+greek	yūnānīyāt	“Greek-esque” (yūnānīyāt)	Graeco-Arabic (yūnānīyāt)	GRE
+kalam	kalām	“scholastic theology” (kalām)	“scholastic-theological” (kalām)	SCH
